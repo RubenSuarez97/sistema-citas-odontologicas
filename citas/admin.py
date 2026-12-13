@@ -1,3 +1,6 @@
 from django.contrib import admin
+from .models import Paciente, Horario, Citas
 
-# Register your models here.
+admin.site.register(Paciente)
+admin.site.register(Horario)
+admin.site.register(Citas)
